@@ -1,0 +1,9 @@
+[package]
+name = "lex-cli"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", feautures = ["full"] }
+reqwest = "0.11"
+scraper = "0.19"
